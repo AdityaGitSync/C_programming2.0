@@ -1,0 +1,1 @@
+//An array is a collection of elements of the same data type stored in contiguous memory locations under a single name.
